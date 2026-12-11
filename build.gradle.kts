@@ -20,7 +20,7 @@ java {
 }
 
 dependencies {
-    api("org.jmonkeyengine:jme3-core:3.10.0-stable")
+    api(libs.jme3.core)
 }
 
 tasks.withType<JavaCompile>().configureEach { // Java compile-time options:

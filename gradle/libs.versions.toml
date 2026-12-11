@@ -1,0 +1,13 @@
+## catalog of libraries and plugins used to build the ToneGodGUI project
+
+[versions]
+
+jme = "3.10.0-stable"
+
+[libraries]
+
+jme3-core = { module = "org.jmonkeyengine:jme3-core", version.ref = "jme" }
+
+[bundles]
+
+[plugins]
